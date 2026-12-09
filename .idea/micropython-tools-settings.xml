@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MicroPythonTools">
+    <option name="activeWebReplPresetId" value="732237b1-19a2-4c25-9735-993be0f6ed07" />
+    <option name="compressUploads" value="false" />
+    <option name="portName" value="COM6" />
+    <option name="shouldAutoDetect" value="false" />
+    <option name="webReplPresets">
+      <map>
+        <entry key="732237b1-19a2-4c25-9735-993be0f6ed07" value="{&quot;id&quot;:&quot;732237b1-19a2-4c25-9735-993be0f6ed07&quot;,&quot;name&quot;:&quot;Default&quot;}" />
+      </map>
+    </option>
+    <option name="webReplPresetsMigrated" value="true" />
+  </component>
+</project>
